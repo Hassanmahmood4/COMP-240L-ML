@@ -12,14 +12,16 @@ Coursework for **Machine Learning Lab** (Semester 5) at Pak-Austria Fachhochschu
 
 | Lab | Topic | Folder |
 |-----|--------|--------|
-| 1 | PIP, packages, and external libraries | `Lab 1/` |
-| 2 | Environments, timing, visualisation, model persistence | `Lab 2/` |
-| 3 | Data wrangling with NumPy and Pandas (housing) | `Lab 3/` |
-| 4 | Data preprocessing for ML (loan pipeline + Section 13 tasks) | `Lab 4/` |
+| 1 | PIP, packages, and external libraries | `Lab 01/` |
+| 2 | Environments, timing, visualisation, model persistence | `Lab 02/` |
+| 3 | Data wrangling with NumPy and Pandas (housing) | `Lab 03/` |
+| 4 | Data preprocessing for ML (loan pipeline + Section 13 tasks) | `Lab 04/` |
 
-Word lab reports live in `Lab Reports/` (`ML LAB 1.docx` … `ML LAB 4.docx`).
+Folder names use two-digit numbers (`Lab 01` … `Lab 10`) so GitHub lists them in lab order.
 
-## Lab 4 layout
+Word lab reports live in `Lab Reports/` (`ML LAB 01.docx` … `ML LAB 04.docx`).
+
+## Lab 04 layout
 
 - `preprocessing.py` — main Parts A–H pipeline (dataset → split → impute/scale/encode → models → leakage demo)
 - `common.py` — shared load/split and preprocess helpers for the exercises
@@ -38,7 +40,7 @@ pip install numpy pandas matplotlib scikit-learn python-docx pillow
 Run a task from its lab folder, for example:
 
 ```bash
-cd "Lab 4"
+cd "Lab 04"
 python task1_robust_scaling.py
 ```
 
