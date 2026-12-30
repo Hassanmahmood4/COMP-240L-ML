@@ -1,0 +1,28 @@
+Pakistan monthly cement dispatches
+
+History through June 2022
+Source: State Bank of Pakistan EasyData series "Domestic Sale and Export of Cement",
+originally published by the All Pakistan Cement Manufacturers Association (APCMA).
+Public teaching copy: Zahedasghar/timeseries data/cement.csv
+https://github.com/Zahedasghar/timeseries/blob/main/data/cement.csv
+
+Coverage: July 1991 to June 2022
+Unit: thousand metric tonnes
+Series: Domestic Cement Sales, Export Cement Sales, Total Cement Sales
+
+Export values are missing before 2002. Cleaning fills those months with
+max(total - domestic, 0), which matches the recorded totals.
+
+Extension: July 2022 to June 2023
+Source: APCMA monthly press releases, as quoted by Business Recorder,
+Profit by Pakistan Today, DAWN, and CemNet. The APCMA site later stopped
+serving those PDF files.
+File: cement_apcma_extension.csv
+
+Published monthly totals and export tonnes were kept. Domestic dispatch was
+stored as total minus export, because several releases rounded local sales
+to two decimals. The July 2022 to June 2023 monthly totals sum to 44,573
+thousand tonnes. APCMA's fiscal-year release gives 44,579 thousand tonnes.
+The 6 thousand-tonne difference is rounding.
+
+The cement history used by the notebook therefore runs from July 1991 to June 2023.
